@@ -1,0 +1,512 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>André Correia | Mathematics &amp; Data Science</title>
+  <meta name="description" content="I’m André Correia, a mathematics graduate studying Big Data Analytics in Madrid. Explore my projects, read my bachelor’s thesis or view my CV.">
+  <meta name="theme-color" content="#fcfaf4">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="André Correia | Mathematics &amp; Data Science">
+  <meta property="og:description" content="Explore my data projects on Luxembourg job ads and bike sharing in Washington, DC. Read my thesis on elliptic curves or view my CV.">
+  <meta property="og:image" content="https://xodex10.github.io/assets/portfolio-preview.jpg">
+  <meta property="og:image:alt" content="André Correia, Mathematics and Data Science, with a cyclist on a blue double loop connecting six projects.">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <link rel="icon" type="image/png" href="./assets/favicon.png">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="./assets/newsreader.woff2">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="./assets/geist.woff2">
+  <link rel="preload" as="image" type="image/webp" href="./assets/double-loop.webp">
+  <link rel="preload" as="image" type="image/webp" href="./assets/pedalling.webp">
+  <link rel="stylesheet" href="./base.css">
+  <link rel="stylesheet" href="./icons.css">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./ride.css">
+  <link rel="stylesheet" href="./reader.css">
+  <link rel="stylesheet" href="./editor.css">
+  <script defer src="./assets/gsap.min.js"></script>
+  <script defer src="./assets/ScrollTrigger.min.js"></script>
+  <script defer src="./copy.js"></script>
+  <script defer src="./figure.js"></script>
+  <script defer src="./assets/cv-embedded.js"></script>
+  <script defer src="./app.js"></script>
+  <script defer src="./ride.js"></script>
+</head>
+<body id="top" class="portfolio">
+  <a href="#projects" data-show-all class="skip">Skip to all projects</a>
+  <main id="main" class="wrap">
+    <section id="ride" aria-label="Double loop project tour">
+      <div class="ride-stage">
+        <header class="site-header">
+          <a href="#top" class="wordmark" aria-label="André Correia, home">AC<span>.</span></a>
+          <nav aria-label="Main">
+            <a href="#projects" data-show-all><span class="icon i-layout-grid" aria-hidden="true"></span>All projects</a>
+            <a href="#about">About</a>
+            <a class="cv-button" href="./assets/andre-correia-cv.pdf" data-open="cv" aria-haspopup="dialog">View CV<span class="icon i-arrow-up-right" aria-hidden="true"></span></a>
+          </nav>
+        </header>
+        <div class="ride-scene">
+          <div class="ride-copy">
+            <div id="welcome">
+              <h1 id="name"><span id="full-name">André Correia</span><span class="period">.</span></h1>
+              <p class="specialty">Mathematics &amp; Data Science</p>
+              <p id="introduction">I studied maths in Luxembourg.
+I’m now doing a master’s in Big Data Analytics in Madrid.</p>
+              <a href="#projects" id="begin" class="primary ride-action">
+                <svg class="mouse" aria-hidden="true" viewBox="0 0 24 32" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round"><rect x="2.5" y="1.5" width="19" height="29" rx="9.5"/><path d="M12 7v6"/></svg>
+                <span id="cue-copy">Scroll to ride</span><span class="icon i-arrow-right" aria-hidden="true"></span>
+              </a>
+            </div>
+            <div id="ride-story" hidden>
+              <div id="story-kicker"></div>
+              <h2 id="story-heading"><span id="story-name"></span><span class="period">.</span></h2>
+              <p id="story-description"></p>
+              <div class="vignette" aria-hidden="true">
+                <div data-visual="luxembourg" class="skill-sketch" hidden>
+                  <span>Ads mentioning cooperation</span>
+                  <div><span>2017–19</span><i></i><b>14.9%</b></div>
+                  <div><span>2023–25</span><i></i><b>31.9%</b></div>
+                </div>
+                <svg data-visual="bike-sharing" viewBox="0 0 320 140" preserveAspectRatio="xMinYMid meet" hidden>
+                  <path class="sketch-grid" d="M4 32H313M4 81H313M4 130H313"/>
+                  <polyline id="mini-friday" class="sketch-ink"/>
+                  <polyline id="mini-saturday" class="sketch-orange" stroke-dasharray="7 6"/>
+                </svg>
+                <div data-visual="digits" class="digit-sketch" hidden>
+                  <span></span><span class="icon i-arrow-right"></span><span></span><span class="icon i-arrow-right"></span><span></span>
+                </div>
+                <svg data-visual="elliptic-curves" viewBox="0 0 368 188" preserveAspectRatio="xMinYMid meet" hidden>
+                  <defs><path id="branch" d="M34.7 94C34.7 84.5 37.3 76.5 41.2 69.6C52 51 75 39.5 104.7 39.5C127 39.5 150 45.5 174.5 54C197.7 62.2 216 69.6 231.6 69.6C253 69.6 271 58.1 294.65 39.84Q334 9.5 368 -27.3"/></defs>
+                  <path class="sketch-grid" d="M0 94H368M168 0V188"/>
+                  <g class="sketch-ink"><use href="#branch"/><use href="#branch" transform="translate(0 188) scale(1 -1)"/></g>
+                  <path stroke="currentColor" stroke-width="2" d="M0 74.5L368 31.22"/>
+                  <path class="sketch-orange reflection" stroke-dasharray="5 5" d="M294.65 39.85V148.15"/>
+                  <g fill="currentColor" stroke="var(--color-bg)" stroke-width="2.4">
+                    <circle cx="41.2" cy="69.6" r="6"/><circle cx="174.5" cy="54" r="6"/>
+                    <circle cx="294.65" cy="39.85" r="6"/><circle cx="294.65" cy="148.15" r="6.5" fill="var(--trail)"/>
+                  </g>
+                </svg>
+                <svg data-visual="k-means" viewBox="0 0 320 140" preserveAspectRatio="xMinYMid meet" id="cluster-sketch" hidden></svg>
+                <div data-visual="cancellations" class="cost-sketch" hidden>
+                  <div><span>One call</span><b>$50</b></div>
+                  <div><span>Missed cancellation</span><b>$300</b></div>
+                </div>
+              </div>
+              <a class="primary ride-action" id="read-stop" aria-haspopup="dialog"><span id="story-link"></span><span class="icon i-arrow-up-right" aria-hidden="true"></span></a>
+            </div>
+            <p class="sr-only" id="ride-status" role="status" aria-atomic="true"></p>
+          </div>
+          <div class="ride-map" role="group" aria-label="Six project stops" aria-describedby="ride-help">
+            <span class="sr-only" id="ride-help">Scroll the page or drag the bike. Choose a label to see the project, then select its button to read it. Left and right arrow keys change stops.</span>
+            <div class="track">
+              <img class="plate" src="./assets/double-loop.webp" fetchpriority="high" width="1440" height="768" draggable="false" alt="A cyclist follows a double loop drawn through a blue Lorenz attractor.">
+              <svg class="road" viewBox="0 0 1200 640" aria-hidden="true">
+                <path id="trace" pathLength="600" stroke-dasharray="600" stroke-dashoffset="588" d="M342 188C481 163 576 252 627 341C691 455 729 506 848 470C974 432 1083 336 1051 242C1026 160 869 133 747 195C667 236 625 281 604 373C583 470 559 504 421 486C285 469 175 389 202 294C218 237 280 199 342 188"/>
+                <g id="wires"></g>
+                <g id="rings"></g>
+              </svg>
+              <div class="rider" aria-hidden="true"><div class="pedals"></div></div>
+              <div id="stops">
+                <button type="button" data-stop="luxembourg" data-title="Job market" data-kicker="Independent project" data-summary="Which skills do employers in Luxembourg ask for? I looked at 276,000 job ads to find out." data-action="View project">Job market</button>
+                <button type="button" data-stop="bike-sharing" data-title="Bike sharing" data-kicker="Statistical learning" data-summary="A Friday and a Saturday, with 5,312 rentals each. Can you tell which day is which?" data-action="Compare the days">Bike sharing</button>
+                <button type="button" data-stop="digits" data-title="Noisy digits" data-kicker="Statistical learning" data-summary="Does removing noise from a handwritten digit make it easier for a model to read?" data-action="Try it yourself">Digits</button>
+                <button type="button" data-stop="elliptic-curves" data-title="Elliptic curves" data-kicker="Bachelor’s thesis" data-summary="How can two people agree on a secret key if anyone can read the messages they exchange?" data-action="Explore the thesis">Thesis</button>
+                <button type="button" data-stop="k-means" data-title="K-means" data-kicker="Parallel computing" data-summary="When several workers share a clustering job, which part should they split?" data-action="Test the speedup">K-means</button>
+                <button type="button" data-stop="cancellations" data-title="Cancellations" data-kicker="Predictive modelling" data-summary="Who should we call if missing a cancellation costs six times as much as a phone call?" data-action="Compare the rules">Cancellations</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="route-bar" role="group" aria-label="Ride progress">
+          <button type="button" id="start-over" aria-label="Back to the start" title="Back to the start">Start</button>
+          <div class="milestones"><div class="scale" aria-hidden="true"><div></div></div></div>
+          <button type="button" id="ride-next" class="text-action"><span>Next: Job market</span><span class="icon i-arrow-right" aria-hidden="true"></span></button>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section" tabindex="-1" aria-labelledby="project-heading">
+      <div class="section-head">
+        <h2 id="project-heading">Selected projects</h2>
+        <button id="all" class="text-action" aria-expanded="false" aria-controls="project-list"><span>All projects</span><span class="icon i-arrow-right" aria-hidden="true"></span></button>
+      </div>
+      <div id="project-list" class="project-list">
+        <article>
+          <a href="#luxembourg" data-open="luxembourg" class="project" aria-haspopup="dialog">
+            <div class="cover"><img src="./assets/luxembourg.webp" srcset="./assets/luxembourg-small.webp 560w, ./assets/luxembourg.webp 960w" sizes="(max-width: 700px) 91vw, (max-width: 1230px) 30vw, 380px" width="960" height="540" alt="The skyline and stone viaduct of Luxembourg City in blue ink"></div>
+            <div class="description">
+              <h3>Luxembourg job skills</h3>
+              <p>I built a dashboard to see which skills employers ask for across 276,000 job ads.</p>
+              <span class="stack">Python <span>·</span> pandas <span>·</span> JavaScript</span>
+            </div>
+            <span class="icon i-arrow-up-right" aria-hidden="true"></span>
+          </a>
+        </article>
+        <article>
+          <a href="#bike-sharing" data-open="bike-sharing" class="project" aria-haspopup="dialog">
+            <div class="cover"><img src="./assets/rental.webp" srcset="./assets/rental-small.webp 560w, ./assets/rental.webp 960w" sizes="(max-width: 700px) 91vw, (max-width: 1230px) 30vw, 380px" width="960" height="540" alt="A bike rider and a long shadow on an orange cycle lane"></div>
+            <div class="description">
+              <h3>Bike-sharing patterns</h3>
+              <p>Two days, 5,312 rentals each. Can the hourly pattern tell us which one was a Saturday?</p>
+              <span class="stack">R <span>·</span> Functional PCA <span>·</span> Classification</span>
+            </div>
+            <span class="icon i-arrow-up-right" aria-hidden="true"></span>
+          </a>
+        </article>
+        <article>
+          <a href="#digits" data-open="digits" class="project" aria-haspopup="dialog">
+            <div class="cover"><img src="./assets/digits.webp" srcset="./assets/digits-small.webp 560w, ./assets/digits.webp 960w" sizes="(max-width: 700px) 91vw, (max-width: 1230px) 30vw, 380px" width="960" height="540" alt="A grid of handwritten digits from MNIST in chalk white on black"></div>
+            <div class="description">
+              <h3>Denoising handwritten digits</h3>
+              <p>Does the cleanest reconstruction also make a digit easier for a model to recognise?</p>
+              <span class="stack">R <span>·</span> PCA <span>·</span> Discriminant analysis</span>
+            </div>
+            <span class="icon i-arrow-up-right" aria-hidden="true"></span>
+          </a>
+        </article>
+        <article hidden>
+          <a href="#cancellations" data-open="cancellations" class="project" aria-haspopup="dialog">
+            <div class="cover"><img src="./assets/cancellations.webp" loading="lazy" width="368" height="207" alt="An isolated shopping trolley carrying a single parcel"></div>
+            <div class="description">
+              <h3>Predicting cancellations</h3>
+              <p>Which customers should we contact when missing a cancellation costs six times as much as a call?</p>
+              <span class="stack">Python <span>·</span> Gradient boosting <span>·</span> Calibration</span>
+            </div>
+            <span class="icon i-arrow-up-right" aria-hidden="true"></span>
+          </a>
+        </article>
+        <article hidden>
+          <a href="#k-means" data-open="k-means" class="project" aria-haspopup="dialog">
+            <div class="cover"><img src="./assets/clusters.webp" loading="lazy" width="368" height="207" alt="Dark, blue and ivory marbles clustered in three groups"></div>
+            <div class="description">
+              <h3>Parallel K-means</h3>
+              <p>What’s the best way to split a clustering job across multiple workers?</p>
+              <span class="stack">Python <span>·</span> Multiprocessing <span>·</span> Threading</span>
+            </div>
+            <span class="icon i-arrow-up-right" aria-hidden="true"></span>
+          </a>
+        </article>
+        <article hidden>
+          <a href="#elliptic-curves" data-open="elliptic-curves" class="project" aria-haspopup="dialog">
+            <div class="cover"><img src="./assets/elliptic-curves.svg" loading="lazy" width="368" height="207" alt="A straight line crossing an elliptic curve and a point reflected in orange"></div>
+            <div class="description">
+              <h3>Elliptic curves over finite fields</h3>
+              <p>I studied how to count the points on an elliptic curve and how their arithmetic is used in key exchange and encryption.</p>
+              <span class="stack">Bachelor’s thesis <span>·</span> University of Luxembourg</span>
+            </div>
+            <span class="icon i-arrow-up-right" aria-hidden="true"></span>
+          </a>
+        </article>
+      </div>
+      <noscript><p>Read my <a href="./assets/Andre-Correia-Bachelor-Thesis.pdf" target="_blank" rel="noopener noreferrer">bachelor’s thesis (PDF)</a> or open the <a href="https://xodex10.github.io/luxembourg-job-market/" target="_blank" rel="noopener noreferrer">Luxembourg dashboard</a> directly. For interactive project notes and figures, enable JavaScript.</p></noscript>
+    </section>
+
+    <section class="section about-section" id="about" aria-labelledby="about-title">
+      <h2 id="about-title">About me</h2>
+      <div class="about-content">
+        <div class="bio">
+          <p id="aim">I’m studying Big Data Analytics at UC3M in Madrid and looking for a data science or analytics internship.</p>
+          <p id="interests">I’m especially interested in statistics, machine learning and how to put a number on uncertainty. If a model gives someone a 70% chance of cancelling, I want to know how often people with that score actually cancel.</p>
+          <p id="teaching">For three years I tutored maths and physics. I liked finding a different example when the first explanation didn’t click.</p>
+          <p id="spare-time">Outside my studies, I run marathons, cycle and play chess.</p>
+        </div>
+        <div class="background">
+          <div class="detail-row">
+            <div><h3>MSc in Big Data Analytics</h3><p>Universidad Carlos III de Madrid</p></div>
+            <span>2026 – present</span>
+          </div>
+          <div class="detail-row">
+            <div><h3>BSc in Mathematics</h3><p>University of Luxembourg</p></div>
+            <span>2022 – 2026</span>
+          </div>
+          <div class="about-actions">
+            <a href="./assets/andre-correia-cv.pdf" class="text-action" data-open="cv" aria-haspopup="dialog">View full CV<span class="icon i-arrow-up-right" aria-hidden="true"></span></a>
+            <a href="#contact" class="text-action">Get in touch<span class="icon i-arrow-down-right" aria-hidden="true"></span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section shapes" aria-labelledby="shapes-heading">
+      <div class="bio">
+        <h2 id="shapes-heading">Behind the double loop</h2>
+        <p id="drawing-note">The blue lines on the ride trace a Lorenz attractor. I added a bike lane through the two loops. Drag the drawing to turn it, or use the arrows to see two more shapes.</p>
+        <p>In <a href="#elliptic-curves" data-open="elliptic-curves" aria-haspopup="dialog">my bachelor’s thesis</a> I studied a different kind of curve. Over a finite field, an elliptic curve looks like a scattering of dots. Its arithmetic has applications in cryptography.</p>
+      </div>
+      <figure class="artwork" aria-label="Interactive mathematical figures">
+        <div class="figure-stage">
+          <canvas id="model" width="1024" height="620" tabindex="0" role="img" aria-label="Blue line drawing of the Lorenz attractor" aria-describedby="figure-help">Two loops of the Lorenz attractor, drawn in blue.</canvas>
+          <span class="sr-only" id="figure-help">Drag or use the arrow keys to rotate. Double click or press Home to reset the view.</span>
+          <button id="reset-figure" aria-label="Reset rotation" title="Reset rotation" hidden><span class="icon i-rotate-ccw" aria-hidden="true"></span></button>
+        </div>
+        <figcaption>
+          <button type="button" id="figure-back" aria-label="Previous figure"><span class="icon i-arrow-left" aria-hidden="true"></span></button>
+          <span class="figure-label" aria-live="polite" aria-atomic="true"><span id="fig-number">Fig. 01</span><span class="fig-slash" aria-hidden="true">/</span><span id="fig-title">Lorenz attractor</span></span>
+          <button type="button" id="figure-next" aria-label="Next figure"><span class="icon i-arrow-right" aria-hidden="true"></span></button>
+        </figcaption>
+      </figure>
+    </section>
+    <section id="contact" class="section contact" aria-labelledby="contact-heading">
+      <div>
+        <h2 id="contact-heading">Get in touch</h2>
+        <div class="email-row">
+          <a class="email" href="mailto:acorreia471@icloud.com" target="_blank" rel="noopener noreferrer">acorreia471@icloud.com</a>
+          <button type="button" class="copy" aria-label="Copy email address" title="Copy email address"><span class="icon i-copy" aria-hidden="true"></span></button>
+        </div>
+      </div>
+      <div class="contact-social">
+        <div class="socials">
+          <a class="social-link" href="https://github.com/Xodex10" target="_blank" rel="noopener noreferrer"><span class="icon i-github" aria-hidden="true"></span>GitHub</a>
+          <a class="social-link" href="https://www.linkedin.com/in/Andr%C3%A9Correia07" target="_blank" rel="noopener noreferrer"><span class="icon i-linkedin" aria-hidden="true"></span>LinkedIn</a>
+        </div>
+        <details class="url-list"><summary>Copy links</summary>
+          <div class="url-row"><a href="https://github.com/Xodex10" target="_blank" rel="noopener noreferrer">https://github.com/Xodex10</a><button type="button" class="copy" aria-label="Copy GitHub URL" title="Copy GitHub URL"><span class="icon i-copy" aria-hidden="true"></span></button></div>
+          <div class="url-row"><a href="https://www.linkedin.com/in/Andr%C3%A9Correia07" target="_blank" rel="noopener noreferrer">https://www.linkedin.com/in/AndréCorreia07</a><button type="button" class="copy" aria-label="Copy LinkedIn URL" title="Copy LinkedIn URL"><span class="icon i-copy" aria-hidden="true"></span></button></div>
+        </details>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap site-footer">
+    <span>© 2026 <span id="credit">André Correia</span></span>
+    <a class="text-action" href="#top">Back to top<span class="icon i-arrow-up" aria-hidden="true"></span></a>
+  </footer>
+  <div id="feedback" role="status" class="feedback" hidden></div>
+
+  <dialog id="editor" aria-labelledby="edit-title">
+    <form id="edit-form">
+      <div class="edit-head">
+        <h2 id="edit-title">Edit portfolio text</h2>
+        <button type="button" id="edit-close" class="close" aria-label="Close editor"><span class="icon i-x" aria-hidden="true"></span></button>
+      </div>
+      <p class="edit-note">Preview changes in this tab. Download your text before you refresh or leave. Nothing is published here.</p>
+      <label class="edit-part">Section<select id="edit-section"></select></label>
+      <div id="edit-fields"></div>
+      <p id="edit-message" role="status" aria-live="polite"></p>
+      <div class="edit-buttons">
+        <input type="file" hidden id="upload-text" accept=".json,application/json">
+        <button type="button" class="text-action" id="load-text">Load text</button>
+        <button type="button" class="text-action" id="download-text"><span class="icon i-download" aria-hidden="true"></span>Download text</button>
+        <button type="submit" class="primary">Preview changes</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="reader" aria-labelledby="reader-title">
+    <div class="reader-bar">
+      <span id="reader-category"></span>
+      <a class="primary download" href="./assets/andre-correia-cv.pdf" download="Andre-Correia-CV.pdf" hidden><span class="icon i-download" aria-hidden="true"></span>Download PDF</a>
+      <button class="close" type="button" aria-label="Close" title="Close (Esc)"><span class="icon i-x" aria-hidden="true"></span></button>
+    </div>
+    <div id="reader-body" class="reader-body"></div>
+    <div id="reader-foot" class="reader-foot">
+      <button id="return-projects" type="button" class="text-action"><span class="icon i-arrow-left" aria-hidden="true"></span>Projects</button>
+      <button id="next-project" type="button" class="text-action">Next project<span class="icon i-arrow-right" aria-hidden="true"></span></button>
+    </div>
+    <div class="feedback" role="status" hidden></div>
+  </dialog>
+
+  <template id="page-luxembourg" data-category="Independent project">
+    <h2 id="reader-title" tabindex="-1">Luxembourg job skills</h2>
+    <p class="lede">Which skills are showing up in a larger share of job ads in Luxembourg?</p>
+    <p>I cleaned job ads from Luxembourg’s employment agency, ADEM. The data covered January 2015 to August 2026 and included 276,463 vacancies with at least one detected skill. I grouped skills using the European ESCO classification and built a dashboard to compare occupations.</p>
+    <figure class="study skill-comparison">
+      <figcaption>Share of vacancies mentioning a skill</figcaption>
+      <label for="skill-choice" class="sr-only">Choose a skill</label>
+      <div class="select">
+        <select id="skill-choice">
+          <option value="14.9,31.9">Cooperate with professionals</option>
+          <option value="31.3,35.3">Communication</option>
+          <option value="32.5,30.8">English</option>
+          <option value="16.8,22.9">Work independently</option>
+          <option value="17.0,22.7">Work in teams</option>
+          <option value="18.4,17.1">German</option>
+        </select><span class="icon i-chevron-down" aria-hidden="true"></span>
+      </div>
+      <div class="bars" aria-live="polite" aria-atomic="true">
+        <div><span>2017–19</span><div class="bar-track"><div></div></div><strong>14.9%</strong></div>
+        <div><span>2023–25</span><div class="bar-track"><div></div></div><strong>31.9%</strong></div>
+      </div>
+      <p class="note">All occupations. Only vacancies with a detected skill are counted.</p>
+    </figure>
+    <h3>Why I compared shares</h3>
+    <p>Ads listed more skills over time, so a higher count alone could be misleading. The share of ads mentioning cooperation more than doubled, from 14.9% to 31.9%. ADEM identifies skills automatically, so a change in the detection method could also affect the trend.</p>
+    <div class="reference"><a href="https://xodex10.github.io/luxembourg-job-market/" target="_blank" rel="noopener noreferrer">Open dashboard<span class="icon i-arrow-up-right" aria-hidden="true"></span></a>
+          <a href="https://github.com/Xodex10/luxembourg-job-market" target="_blank" rel="noopener noreferrer">GitHub repository<span class="icon i-arrow-up-right" aria-hidden="true"></span></a></div>
+        <details class="url-list"><summary>Copy links</summary>
+          <div class="url-row"><a href="https://xodex10.github.io/luxembourg-job-market/" target="_blank" rel="noopener noreferrer">https://xodex10.github.io/luxembourg-job-market/</a><button type="button" class="copy" aria-label="Copy Open dashboard URL" title="Copy Open dashboard URL"><span class="icon i-copy" aria-hidden="true"></span></button></div>
+          <div class="url-row"><a href="https://github.com/Xodex10/luxembourg-job-market" target="_blank" rel="noopener noreferrer">https://github.com/Xodex10/luxembourg-job-market</a><button type="button" class="copy" aria-label="Copy GitHub repository URL" title="Copy GitHub repository URL"><span class="icon i-copy" aria-hidden="true"></span></button></div>
+        </details>
+  </template>
+
+  <template id="page-bike-sharing" data-category="Group coursework · Statistical learning">
+    <h2 id="reader-title" tabindex="-1">Bike-sharing patterns</h2>
+    <p class="lede">On a Friday and a Saturday in Washington, DC, Capital Bikeshare recorded exactly 5,312 rentals. The totals were identical, but the two days looked very different by the hour.</p>
+    <figure class="study bike-example">
+      <figcaption>Rentals by hour</figcaption>
+      <div class="bike-legend">
+        <div>Fri, 3 Jun 2011 <strong id="friday">502</strong></div>
+        <div>Sat, 30 Apr 2011 <strong id="saturday">91</strong></div>
+      </div>
+      <div class="bike-chart">
+        <svg id="bike-lines" role="img" aria-label="Friday has morning and evening peaks. Saturday peaks in the afternoon. Use the hour slider to compare the exact counts."></svg>
+      </div>
+      <div class="range-row">
+        <label for="rental-hour">Hour</label>
+        <input type="range" min="0" max="23" value="8" id="rental-hour">
+        <output for="rental-hour" id="hour-text">08:00</output>
+      </div>
+    </figure>
+    <h3>What the daily total missed</h3>
+    <p>At 08:00, Friday had 502 rentals to Saturday’s 91. At 15:00, the pattern reversed: 212 on Friday and 499 on Saturday.</p>
+    <p>We smoothed the hourly counts with Fourier functions and used functional principal component analysis to summarise each day. We trained classifiers on 2011 and tested them on all 366 days of 2012.</p>
+    <p>Quadratic discriminant analysis correctly classified 353 days (96.45%) as weekdays or weekends. The model saw each day’s complete curve, so this was a classification task, not a demand forecast.</p>
+    <div class="reference"><a href="https://archive.ics.uci.edu/dataset/275/bike-sharing-dataset" target="_blank" rel="noopener noreferrer">Bike Sharing dataset, H. Fanaee-T · UCI<span class="icon i-arrow-up-right" aria-hidden="true"></span></a><a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0<span class="icon i-arrow-up-right" aria-hidden="true"></span></a></div>
+        <details class="url-list"><summary>Copy links</summary>
+          <div class="url-row"><a href="https://archive.ics.uci.edu/dataset/275/bike-sharing-dataset" target="_blank" rel="noopener noreferrer">https://archive.ics.uci.edu/dataset/275/bike-sharing-dataset</a><button type="button" class="copy" aria-label="Copy Bike Sharing dataset, H. Fanaee-T · UCI URL" title="Copy Bike Sharing dataset, H. Fanaee-T · UCI URL"><span class="icon i-copy" aria-hidden="true"></span></button></div>
+        </details>
+  </template>
+
+  <template id="page-digits" data-category="Group coursework · Statistical learning">
+    <h2 id="reader-title" tabindex="-1">Denoising handwritten digits</h2>
+    <p class="lede">How many principal components should we keep? It depends on whether we want to reconstruct the image or read the digit.</p>
+    <figure class="study digit-example">
+      <figcaption>Reconstruct the same three digits</figcaption>
+      <div class="digit-grid" role="img" aria-label="Handwritten digits 3, 7 and 8: original, noisy and reconstructed with 44 principal components.">
+        <div class="digit-tile clean"></div><div class="digit-tile noisy"></div><div class="digit-tile restored"></div>
+      </div>
+      <div class="digit-labels"><span>Original</span><span>High noise</span><span>Reconstructed</span></div>
+      <fieldset id="components"><legend>Components kept</legend>
+        <label><input type="radio" name="pca" value="10"><span>10</span></label>
+        <label><input type="radio" name="pca" value="44" checked><span>44</span></label>
+        <label><input type="radio" name="pca" value="87"><span>87</span></label>
+        <label><input type="radio" name="pca" value="154"><span>154</span></label>
+        <label><input type="radio" name="pca" value="200"><span>200</span></label>
+      </fieldset>
+      <p class="note">Validation mean squared error: <output id="mse" aria-live="polite">0.028274</output></p>
+    </figure>
+    <h3>Two different answers</h3>
+    <p>We added noise to images of handwritten digits from MNIST. At the highest noise level, 87 components gave the lowest reconstruction error on the validation set. Keeping 200 brought back some of the noise.</p>
+    <p>For recognising the digits with quadratic discriminant analysis, validation favoured 44 components. On 12,000 test images, accuracy rose from 90.23% using selected noisy pixels to 94.41% using those 44 scores.</p>
+    <div class="reference"><a href="https://www.tensorflow.org/datasets/catalog/mnist" target="_blank" rel="noopener noreferrer">MNIST dataset<span class="icon i-arrow-up-right" aria-hidden="true"></span></a></div>
+        <details class="url-list"><summary>Copy links</summary>
+          <div class="url-row"><a href="https://www.tensorflow.org/datasets/catalog/mnist" target="_blank" rel="noopener noreferrer">https://www.tensorflow.org/datasets/catalog/mnist</a><button type="button" class="copy" aria-label="Copy MNIST dataset URL" title="Copy MNIST dataset URL"><span class="icon i-copy" aria-hidden="true"></span></button></div>
+        </details>
+  </template>
+
+  <template id="page-cancellations" data-category="Group coursework · Predictive modelling">
+    <h2 id="reader-title" tabindex="-1">Predicting cancellations</h2>
+    <p class="lede">If a missed cancellation costs more than an unnecessary call, should we still wait for a 50% probability before contacting someone?</p>
+    <p>We compared classification models using 20,186 customer records. Our selected gradient boosting model was 87.84% accurate on a held-out test set. To decide whom to contact, we also needed an estimate of the cost of each mistake.</p>
+    <figure class="study">
+      <figcaption>Three contact rules on the test set</figcaption>
+      <table class="cost">
+        <thead><tr><th>Rule</th><th>Threshold</th><th>Accuracy</th><th>Modelled cost</th></tr></thead>
+        <tbody>
+          <tr><td>Default</td><td>50%</td><td>87.84%</td><td>$185,900</td></tr>
+          <tr><td>Tuned</td><td>28.22%</td><td>84.18%</td><td>$179,100</td></tr>
+          <tr><td>Calibrated</td><td>16.67%</td><td>83.53%</td><td>$178,600</td></tr>
+        </tbody>
+      </table>
+      <p class="note">These are estimates under the assumptions of the exercise, not money saved by a company.</p>
+    </figure>
+    <h3>When lower accuracy costs less</h3>
+    <p>We assumed a call costs $50, a missed cancellation costs $300 and contacting a customer prevents cancellation. Under those assumptions, a call breaks even at a cancellation probability of one in six.</p>
+    <p>Applying that rule to calibrated probabilities reduced estimated cost by $7,300 compared with the default rule. In practice, the next question is how often a call actually changes someone’s mind.</p>
+  </template>
+
+  <template id="page-k-means" data-category="Group coursework · Parallel computing">
+    <h2 id="reader-title" tabindex="-1">Parallel K-means</h2>
+    <p class="lede">We compared two ways of splitting a clustering task: distribute whole runs of K-means, or share the work inside each run.</p>
+    <p>In the first version, workers tried different numbers of clusters independently. In the second, they split up the rows when assigning points to clusters, but the centroid updates still ran in sequence.</p>
+    <figure class="study parallel-example">
+      <figcaption>Predicted speedup over one worker</figcaption>
+      <div class="range-row">
+        <label for="workers">Workers</label>
+        <input type="range" id="workers" min="1" max="32" step="1" value="10">
+        <output for="workers" id="worker-count">10</output>
+      </div>
+      <div class="bars" aria-live="polite" aria-atomic="true">
+        <div><span>Whole runs</span><div class="bar-track"><div></div></div><strong>4.10×</strong></div>
+        <div><span>Split rows</span><div class="bar-track"><div></div></div><strong>1.73×</strong></div>
+      </div>
+      <p class="note">Amdahl’s law, assuming no extra overhead. These are theoretical estimates, not timed results.</p>
+    </figure>
+    <h3>What limits the speedup?</h3>
+    <p>Profiling the serial code showed that trying different numbers of clusters took 84% of the runtime. Assigning rows accounted for just 47%. Parallelising the larger share leaves less sequential work holding up the whole job.</p>
+    <p>In a real run, workers also spend time exchanging data and waiting for each other. That’s why we kept the theoretical estimates separate from the timings.</p>
+    <div class="reference"><a href="https://www.cs.cornell.edu/courses/cs3410/2024fa/notes/parallel-perf.html" target="_blank" rel="noopener noreferrer">Amdahl’s law · Cornell CS 3410<span class="icon i-arrow-up-right" aria-hidden="true"></span></a></div>
+        <details class="url-list"><summary>Copy links</summary>
+          <div class="url-row"><a href="https://www.cs.cornell.edu/courses/cs3410/2024fa/notes/parallel-perf.html" target="_blank" rel="noopener noreferrer">https://www.cs.cornell.edu/courses/cs3410/2024fa/notes/parallel-perf.html</a><button type="button" class="copy" aria-label="Copy Amdahl’s law · Cornell CS 3410 URL" title="Copy Amdahl’s law · Cornell CS 3410 URL"><span class="icon i-copy" aria-hidden="true"></span></button></div>
+        </details>
+  </template>
+
+  <template id="page-elliptic-curves" data-category="Bachelor’s thesis · Mathematics · 2025">
+    <h2 id="reader-title" tabindex="-1">Elliptic curves over finite fields</h2>
+    <p class="lede">How can two people agree on a secret key without sending it to each other? In my bachelor’s thesis, I studied how the geometry of elliptic curves gives us a way to do arithmetic with a finite set of points.</p>
+    <div class="reference">
+      <a href="./assets/Andre-Correia-Bachelor-Thesis.pdf" target="_blank" rel="noopener noreferrer"><span class="icon i-file-text" aria-hidden="true"></span>Read full thesis (PDF)<span class="icon i-arrow-up-right" aria-hidden="true"></span></a>
+    </div>
+    <h3>A curve with 20 points</h3>
+    <p>Take y² = x³ + 4x + 20, an example from Chapter 2. Over the real numbers, it traces a smooth curve. When I work modulo 17, each coordinate can only take a value from 0 to 16. Just 19 pairs satisfy the equation. One extra point, the point at infinity, acts as zero for addition and brings the total to 20.</p>
+    <p>How much can that count vary? I worked through a proof of Hasse’s theorem using the Frobenius map, whose fixed points are precisely the points defined over the field. For a field with q elements, the count differs from q + 1 by at most 2√q.</p>
+    <figure class="study">
+      <figcaption>Hasse’s bound across prime fields</figcaption>
+      <a href="./assets/Andre-Correia-Bachelor-Thesis.pdf#page=18" target="_blank" rel="noopener noreferrer" aria-label="See the original plot on page 17 of the thesis (PDF)">
+        <img src="./assets/hasse-bound.png" width="627" height="468" alt="As the prime increases, the blue point counts, measured relative to p + 1, stay between the red curves at plus and minus twice the square root of p.">
+      </a>
+      <p class="note">For primes p up to 10,000, I plotted the difference between the point count and p + 1. Each blue dot falls between the two red bounds. The original plot is on page 17 of my thesis.</p>
+    </figure>
+    <h3>How two people reach the same point</h3>
+    <p>The points form a group, so we can multiply a point by a whole number through repeated addition. In elliptic-curve Diffie–Hellman, Alice and Bob start with the same public point. Each multiplies it by a private number and sends the resulting point to the other.</p>
+    <p>Each then applies their own multiplier to the other’s point. The order of the two multiplications makes no difference, so they reach the same point and can derive the same key. I also worked through ElGamal encryption, where the sender uses a shared point to disguise a message.</p>
+    <figure class="study curve-example">
+      <figcaption>Addition over the reals <span>y² = x³ − 3x + 3</span></figcaption>
+      <svg id="curve-plot" role="img" aria-labelledby="curve-title" aria-describedby="curve-description">
+        <title id="curve-title">Adding P and Q on an elliptic curve over the real numbers</title>
+        <desc id="curve-description">The line through P and Q meets the curve at T. Its reflection across the horizontal axis gives P plus Q.</desc>
+        <path class="curve-axes"/>
+        <path class="curve-line"/>
+        <path class="curve-chord"/>
+        <path class="curve-mirror"/>
+        <g id="curve-p"><circle r="5.5"/><text x="-10" y="-9" text-anchor="end">P</text></g>
+        <g id="curve-q"><circle class="q-ring" r="13"/><circle r="6.5"/><text y="-19" text-anchor="middle">Q</text></g>
+        <g id="curve-t"><circle r="5.5"/><text x="10" y="18">T</text></g>
+        <g id="curve-sum"><circle r="7"/><text>P + Q</text></g>
+      </svg>
+      <div class="range-row">
+        <label for="curve-x">Move Q</label>
+        <input id="curve-x" type="range" min="-0.25" max="0.80" step="0.01" value="0.10" aria-describedby="curve-hint">
+        <output id="curve-value" for="curve-x">x = 0.10</output>
+      </div>
+      <p class="note" id="curve-hint">This illustration uses a different curve over the real numbers so you can see the geometry. Drag Q or use the slider. The line through P and Q meets the curve again at T. Reflect T across the horizontal axis to get the orange point, P + Q.</p>
+    </figure>
+    <p class="thesis-credit"><cite><a href="./assets/Andre-Correia-Bachelor-Thesis.pdf" target="_blank" rel="noopener noreferrer">Elliptic curves over finite fields and some applications to cryptography<span class="icon i-arrow-up-right" aria-hidden="true"></span></a></cite><br>André Correia · University of Luxembourg, 2025. Geometry illustration based on Section 1.2.1.</p>
+  </template>
+
+  <template id="page-cv" data-category="Curriculum vitae">
+    <div class="resume">
+      <h2 id="reader-title" tabindex="-1">André Correia</h2>
+      <div class="cv-line"><span id="cv-city">Madrid, Spain</span> <span>·</span> <a href="mailto:acorreia471@icloud.com" target="_blank" rel="noopener noreferrer">acorreia471@icloud.com</a></div>
+      <p>Mathematics graduate and MSc Big Data Analytics student at UC3M. I’m looking for a data science or data analyst internship.</p>
+
+      <h3>Education</h3>
+      <div class="detail-row"><div><h4>MSc in Big Data Analytics</h4><p>Universidad Carlos III de Madrid</p></div><span>2026 – present</span></div>
+      <div class="detail-row"><div><h4>BSc in Mathematics</h4><p>University of Luxembourg</p></div><span>2022 – 2026</span></div>
+      <div class="detail-row"><div><h4>Secondary school diploma, Mathematics–Informatics</h4><p>Lycée Hubert Clément · Mention Bien</p></div><span>2021</span></div>
+      <h3>Projects</h3>
+      <button type="button" class="text-action" data-open="luxembourg"><span id="cv-project-title">Luxembourg job skills dashboard</span><span class="icon i-arrow-up-right" aria-hidden="true"></span></button>
+      <p>I used Python and pandas to clean about 276,000 job ads, classified skills with ESCO and built an interactive dashboard by occupation.</p>
+      <h3>Skills</h3>
+      <dl>
+        <dt>Programming</dt><dd>Python (pandas, NumPy, Matplotlib), R, SQL</dd>
+        <dt>Data &amp; tools</dt><dd>Power BI, MongoDB, MPI, Jupyter, Git, GitHub, Excel, LaTeX</dd>
+        <dt>Languages</dt><dd>Portuguese (C2), English (C1), French (C1), German (C1), Luxembourgish (C1), Spanish (A2)</dd>
+      </dl>
+      <h3>Experience</h3>
+      <div class="detail-row"><div><h4>Private maths and physics tutor</h4><p>Self-employed</p></div><span>2023 – 2026</span></div>
+      <p>I adapted explanations and exercises to each student’s level. I’ve also worked as a cashier at Cactus, a receptionist at Ozone Trampoline and Ninja Parc, and an event assistant at Service National de la Jeunesse.</p>
+      <h3>Interests</h3>
+      <p>Marathon running, cycling, video games, chess, piano, football, tennis and exploring new cities.</p>
+    </div>
+  </template>
+</body>
+</html>

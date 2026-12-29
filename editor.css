@@ -1,0 +1,49 @@
+/* Drafts live in memory. The editor never appears in normal navigation. */
+#editor {
+  width: min(650px, 94vw); margin: auto; padding: 0; border-radius: 14px;
+  max-width: none; max-height: 92dvh; overflow: hidden; background: var(--paper);
+  color: var(--color-text); border: 0; box-shadow: 0 26px 96px rgb(22 36 64 / .17);
+  --pad: clamp(17px, 3vw, 32px);
+}
+#editor::backdrop { background: rgb(17 30 54 / .42); backdrop-filter: blur(4px); }
+#edit-form {
+  display: grid; grid-template-rows: auto auto auto minmax(0,1fr) auto auto;
+  max-height: 92dvh;
+}
+.edit-head, .edit-buttons, .edit-part { display: flex; align-items: center; padding-inline: var(--pad); gap: 15px; }
+.edit-head { justify-content: space-between; padding-top: 17px; }
+.edit-head h2 { font-size: var(--t-feature); padding-top: .12em; }
+.edit-note, #edit-fields p, #edit-message {
+  font-size: var(--t-caption); line-height: var(--body-line); color: var(--muted);
+}
+.edit-note { margin: 5px var(--pad) 17px; }
+.edit-part, #edit-fields label { font-size: var(--t-caption); font-weight: 560; line-height: var(--label-line); }
+.edit-part { padding-bottom: 17px; border-bottom: 1px solid var(--line); }
+#edit-fields { padding: 21px var(--pad); overflow: auto; overscroll-behavior: contain; }
+#edit-fields p { margin-bottom: 18px; }
+#edit-fields label { display: block; }
+#edit-fields label + label { margin-top: 17px; }
+#editor :is(select, input, textarea) {
+  display: block; border-radius: 5px; background-color: transparent; font-weight: 420;
+  font-size: var(--t-label); line-height: var(--body-line); padding: 9px 11px;
+  color: var(--color-text); width: 100%; border: 1px solid #c8cbd0;
+}
+#editor select { flex: 1; min-width: 0; }
+#edit-fields :is(input, textarea) { margin-top: .44em; }
+#editor textarea { resize: vertical; min-height: 78px; }
+#edit-message:not(:empty) { padding: 9px var(--pad); background: var(--slip); color: var(--color-text); }
+#edit-message.error { color: #992e12; }
+.edit-buttons { border-top: 1px solid var(--line); justify-content: flex-end; padding-block: 14px; gap: 20px; }
+.edit-buttons button { font-size: var(--t-caption); }
+#load-text { margin-right: auto; }
+.edit-buttons .primary { padding-inline: 18px; min-height: 44px; }
+#cv-city { padding: 0; }
+@media(max-width: 540px) {
+  .edit-buttons { flex-wrap: wrap; gap: 0 16px; padding-block: 2px 12px; }
+  .edit-buttons .primary { width: 100%; font-size: var(--t-label); }
+  #editor { max-height: 96dvh; }
+  #edit-form { max-height: 96dvh; }
+  .edit-part { padding-bottom: 12px; }
+  .edit-head { padding-top: 8px; }
+  .edit-note { margin: 0 var(--pad) 10px; }
+}

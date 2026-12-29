@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 368 207" width="368" height="207">
+  <title>A reflected point on an elliptic curve</title>
+  <defs>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r="1.1" fill="#dbe6ff" opacity=".45"/>
+    </pattern>
+    <path id="branch" d="M34.7 103.5 C34.7 94 37.3 86 41.2 79.1 C52 60.5 75 49 104.7 49 C127 49 150 55 174.5 63.5 C197.7 71.7 216 79.1 231.6 79.1 C253 79.1 271 67.6 294.65 49.34 Q334 19 368 -17.8"/>
+  </defs>
+  <path fill="#1746cf" d="M0 0h368v207H0z"/>
+  <path fill="url(#grid)" d="M0 0h368v207H0z"/>
+  <path d="M0 103.5h368M168 0v207" stroke="#aabbfc" stroke-width="1.4"/>
+  <g fill="none" stroke="#fff9e8" stroke-width="5.6">
+    <use href="#branch"/>
+    <use href="#branch" transform="translate(0 207) scale(1 -1)"/>
+  </g>
+  <path stroke="#ff9c53" stroke-width="3.4" d="M0 84L368 40.72"/>
+  <path stroke="#ffd088" stroke-width="3" stroke-dasharray="6 5" d="M294.65 49.35v108.3"/>
+  <g fill="#132457" stroke="#fff8e3" stroke-width="3">
+    <circle cx="41.2" cy="79.1" r="7"/>
+    <circle cx="174.5" cy="63.5" r="7"/>
+    <circle cx="294.65" cy="49.35" r="7"/>
+    <circle cx="294.65" cy="157.65" r="10" fill="#ff712a"/>
+  </g>
+</svg>
